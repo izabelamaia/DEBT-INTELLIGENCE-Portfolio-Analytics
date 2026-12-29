@@ -1,96 +1,127 @@
-Análise de Carteira e Negociação de Dívidas com SQL
+# SQL | Portfolio & Debt Negotiation Analytics
 
-Projeto de análise de uma base fictícia de clientes, contratos, dívidas e negociações, desenvolvido para praticar SQL e análise de dados utilizando MySQL.
+SQL-based data analysis project focused on customer portfolios, debt negotiation, delinquency, financial risk, and operational performance using MySQL.
 
--- Objetivo
-Criar e analisar uma base de dados fictícia voltada para cobrança e negociação de dívidas, utilizando consultas SQL para gerar indicadores e identificar padrões relacionados à inadimplência, risco, contatos e desempenho operacional.
+## Overview
 
--- Estrutura da Base
-A tabela principal `base_negociacao_BULGARELLI` contém informações sobre:
+This project was developed to simulate a debt collection and negotiation environment using a fictional database containing customer, contract, debt, and negotiation information.
 
-* Clientes
-* Contratos
-* Tipos de empréstimo
-* Valores de dívida
-* Saldo de risco
-* Dias de atraso
-* Parcelas em atraso
-* Tentativas de contato
-* Status de negociação
-* Canais de atendimento
-* Funcionários responsáveis
-* Datas de inclusão e atualização
-* Indicadores de propensão e risco
+The solution applies SQL queries and analytical techniques to extract insights, calculate financial indicators, identify delinquency patterns, assess portfolio risk, and evaluate operational performance.
 
-Os dados utilizados são fictícios e foram criados exclusivamente para fins de estudo e portfólio.
+## Architecture
 
--- Principais Análises
-Foram desenvolvidas consultas para analisar:
+MySQL Database  
+↓  
+Data Querying & Extraction (SQL)  
+↓  
+Data Processing & KPI Calculation  
+↓  
+Portfolio & Risk Analysis  
+↓  
+Rankings, Analytical Views & Executive Dashboard
 
-* Quantidade total de clientes
-* Quantidade de contratos
-* Valor total das dívidas
-* Valor total em atraso
-* Saldo total de risco
-* Quantidade de clientes inadimplentes
-* Ticket médio das dívidas
-* Maior dívida
-* Média de dias de atraso
-* Quantidade de tentativas de contato
-* Inadimplência por tipo de empréstimo
-* Distribuição por status de negociação
-* Análise por canal de atendimento
-* Desempenho por funcionário
-* Ranking dos maiores devedores
-* Distribuição das faixas de atraso
-* Análise de parcelas
-* Clientes com alto risco
-* Clientes com muitas tentativas de contato e sem negociação
+## Technologies
 
--- Recursos SQL Utilizados
-Durante o projeto foram utilizados:
+- MySQL
+- SQL
+- Git
+- GitHub
 
-* `SELECT`
-* `WHERE`
-* `GROUP BY`
-* `HAVING`
-* `ORDER BY`
-* `CASE`
-* `COUNT()`
-* `SUM()`
-* `AVG()`
-* `MAX()`
-* `MIN()`
-* `ROUND()`
-* `RANK()`
-* `WITH` / CTE
-* `CREATE VIEW`
-* Funções de agregação
-* Filtros e classificações
-* Cálculo de percentuais
+## Database Structure
 
--- Indicadores
-O projeto possui um painel geral de indicadores com informações sobre:
+The main table, `base_negociacao_BULGARELLI`, contains information about:
 
-* Clientes
-* Contratos
-* Dívidas
-* Saldo de risco
-* Inadimplência
-* Parcelas
-* Dias de atraso
-* Tentativas de contato
+- Customers
+- Contracts
+- Loan types
+- Outstanding debt amounts
+- Financial risk balances
+- Days past due
+- Overdue installments
+- Contact attempts
+- Negotiation statuses
+- Customer service channels
+- Responsible employees
+- Inclusion and update dates
+- Risk and propensity indicators
 
--- Tecnologias
-* MySQL
-* SQL
-* Git
-* GitHub
+All data is fictional and was created exclusively for educational and portfolio demonstration purposes.
 
--- Destaques
-O projeto utiliza uma base fictícia para simular um cenário de cobrança e negociação, permitindo aplicar SQL em análises semelhantes às encontradas em ambientes corporativos.
+## Analytics & Reports
 
-Entre os principais recursos estão a classificação de risco utilizando CTE, criação de VIEW para clientes inadimplentes, rankings, indicadores de carteira e análises de desempenho operacional.
+The project includes analytical queries covering:
 
--- Observação
-Todos os dados utilizados neste projeto são fictícios e foram criados exclusivamente para fins de aprendizado, demonstração técnica e portfólio.
+- Total number of customers and contracts
+- Total outstanding debt
+- Total overdue amounts
+- Overall financial risk exposure
+- Number of delinquent customers
+- Average debt value
+- Highest outstanding debt
+- Average days past due
+- Total contact attempts
+- Delinquency by loan type
+- Negotiation status distribution
+- Customer service channel analysis
+- Employee performance analysis
+- Top debtors ranking
+- Delinquency aging distribution
+- Installment analysis
+- High-risk customer identification
+- Customers with repeated contact attempts and no successful negotiation
+
+## SQL Techniques
+
+The project applies several SQL features and analytical techniques:
+
+- `SELECT`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`
+- `CASE` statements
+- Aggregate functions: `COUNT()`, `SUM()`, `AVG()`, `MAX()`, `MIN()`
+- `ROUND()` for numerical formatting
+- `RANK()` for analytical rankings
+- `WITH` / Common Table Expressions (CTEs)
+- `CREATE VIEW` for reusable analytical queries
+- Filtering and data classification
+- Percentage calculations
+- Financial and operational KPI calculations
+
+## Dashboard & KPIs
+
+The project includes a general KPI dashboard designed to provide an overview of portfolio performance through indicators such as:
+
+- Customers
+- Contracts
+- Outstanding debt
+- Financial risk exposure
+- Delinquency
+- Overdue installments
+- Days past due
+- Contact attempts
+
+## Key Features
+
+- Customer portfolio segmentation
+- Financial risk classification using CTEs
+- Analytical views for delinquent customers
+- Ranking of highest-debt customers
+- Portfolio performance indicators
+- Debt aging analysis
+- Operational performance monitoring
+- Identification of customers with high contact frequency and no negotiation outcome
+
+## Project Goals
+
+- Develop practical SQL skills through a realistic business scenario.
+- Transform raw data into meaningful business indicators.
+- Analyze delinquency and financial risk.
+- Identify patterns in debt negotiation and customer interactions.
+- Apply SQL analytical functions to support data-driven decisions.
+- Simulate operational analytics commonly used in corporate environments.
+
+## Data Disclaimer
+
+All data used in this project is fictional and was created exclusively for learning, technical demonstration, and portfolio development purposes.
+
+---
+
+**SQL | Data Analytics | Portfolio Intelligence | Financial Risk Analysis**
